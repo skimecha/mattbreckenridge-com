@@ -1,0 +1,336 @@
+{
+  "id": "authored/aircraft-structure",
+  "kind": "authored",
+  "title": "Aircraft Structure Quiz",
+  "subtitle": "Original questions authored from PHAK chapters 3 and 6",
+  "source": {
+    "name": "Authored for mattbreckenridge.com from the Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25), chapters 3 and 6",
+    "note": "Original questions grounded in public-domain FAA handbooks. Editable; this bank is independent of the verbatim FAA sample bank."
+  },
+  "answerKey": {
+    "source": "authored"
+  },
+  "passPct": 70,
+  "timeLimitMin": 40,
+  "figures": {},
+  "acs": {
+    "PA.I.B": "Airworthiness requirements",
+    "PA.I.G": "Operation of systems",
+    "PA.IV.B": "Takeoffs, landings, go-arounds: knowledge",
+    "PA.VII.A": "Slow flight and stalls: knowledge"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What primarily distinguishes semimonocoque fuselage construction from monocoque construction?",
+      "options": [
+        "A substructure of bulkheads, formers, and stringers reinforces the stressed skin.",
+        "The skin carries no flight loads; an internal truss of welded tubing carries them all.",
+        "The skin is molded from composite material instead of riveted aluminum."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "Monocoque relies on the stressed skin alone and collapses easily once deformed, like a beverage can. Semimonocoque adds bulkheads/formers and stringers that take some of the bending stress. PHAK 3-8 to 3-9."
+    },
+    {
+      "n": 2,
+      "stem": "On a single-engine airplane, the firewall between the engine and the cabin is usually made of",
+      "options": [
+        "fire-retardant composite sandwich panel.",
+        "anodized aluminum alloy.",
+        "stainless steel."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "The firewall is a fireproof partition of heat-resistant material, usually stainless steel. PHAK 3-9."
+    },
+    {
+      "n": 3,
+      "stem": "A tool is dropped on a composite wing skin and leaves no visible mark. What should the pilot conclude?",
+      "options": [
+        "No mark means no damage; composites that are damaged always show surface cracking.",
+        "Minor damage is certain but acceptable, because composites fail gradually like aluminum.",
+        "Internal delamination is possible despite the clean surface, and an inspector familiar with composites should examine it."
+      ],
+      "answer": "C",
+      "acs": "PA.I.B.K3",
+      "chapter": "aircraft-structure",
+      "note": "Low-energy impacts can cause extensive cone-shaped delamination with no visible surface sign; whitish areas in fiberglass are one tip-off. PHAK 3-10 to 3-11."
+    },
+    {
+      "n": 4,
+      "stem": "Why do composite aircraft often restrict which paint colors may be used?",
+      "options": [
+        "Dark colors raise skin temperatures, and many epoxy resins begin to weaken above about 150 °F.",
+        "Dark pigments chemically attack epoxy resin over time.",
+        "Light colors are required so hidden delamination shows through the paint."
+      ],
+      "answer": "A",
+      "acs": "PA.I.B.K3",
+      "chapter": "aircraft-structure",
+      "note": "The concern is heat damage to the resin. Paint may only be removed mechanically; chemical strippers cause unrepairable damage. PHAK 3-10 to 3-11."
+    },
+    {
+      "n": 5,
+      "stem": "How is lightning protection provided on a carbon fiber composite aircraft?",
+      "options": [
+        "Carbon fiber conducts well enough that no additional protection is needed.",
+        "A layer of insulating fiberglass isolates the strike at the attachment point.",
+        "Fine copper mesh bonded to the skin spreads the strike energy over a large area."
+      ],
+      "answer": "C",
+      "acs": "PA.I.B.K3",
+      "chapter": "aircraft-structure",
+      "note": "Carbon fiber conducts, but not as well as aluminum, so copper mesh is added (aluminum mesh on fiberglass). Repairs must restore the mesh. PHAK 3-11 to 3-12."
+    },
+    {
+      "n": 6,
+      "stem": "In straight-and-level, unaccelerated flight, drag acts",
+      "options": [
+        "rearward, parallel to the relative wind.",
+        "rearward, parallel to the longitudinal axis.",
+        "downward, perpendicular to the flight path."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "Drag opposes thrust and acts rearward parallel to the relative wind; thrust, as a general rule, acts parallel to the longitudinal axis. PHAK 3-4 to 3-5."
+    },
+    {
+      "n": 7,
+      "stem": "The three axes of rotation of an airplane all pass through the",
+      "options": [
+        "center of pressure.",
+        "center of gravity.",
+        "wing root quarter-chord point."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "Longitudinal (roll), lateral (pitch), and vertical (yaw) axes intersect at the CG. PHAK 3-5."
+    },
+    {
+      "n": 8,
+      "stem": "An airplane loaded with its center of gravity too far aft may be impossible to recover from a stall because",
+      "options": [
+        "the wings exceed their critical angle of attack at a higher airspeed.",
+        "there may not be enough elevator nose-down authority at low airspeed to pitch the nose down.",
+        "the added tail-down force raises the stall speed beyond the flap operating range."
+      ],
+      "answer": "B",
+      "acs": "PA.VII.A.K1",
+      "chapter": "aircraft-structure",
+      "note": "Aft CG makes the airplane less stable and can leave the elevator without enough nose-down force at stall airspeed. Too far forward instead leaves too little nose-up force to flare. PHAK 3-5."
+    },
+    {
+      "n": 9,
+      "stem": "Which wing components give the wing its airfoil shape?",
+      "options": [
+        "The spars",
+        "The stringers",
+        "The ribs"
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "Ribs determine the shape and thickness of the wing; spars and stringers carry and stiffen. PHAK 3-6."
+    },
+    {
+      "n": 10,
+      "stem": "A high-wing airplane whose wings are supported by external struts attached about halfway out the span uses what type of wing structure?",
+      "options": [
+        "Full cantilever",
+        "Semi-cantilever",
+        "Monospar truss"
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "Externally braced wings are semi-cantilever; a full cantilever wing carries loads with no external struts. PHAK 3-5 to 3-6."
+    },
+    {
+      "n": 11,
+      "stem": "The empennage of a conventional airplane consists of the",
+      "options": [
+        "vertical stabilizer, horizontal stabilizer, rudder, elevator, and trim tabs.",
+        "ailerons, flaps, and wing spoilers.",
+        "rudder, elevator, and wing-mounted trim surfaces."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "The tail group: fixed vertical and horizontal stabilizers plus movable rudder, elevator, and one or more trim tabs. PHAK 3-7."
+    },
+    {
+      "n": 12,
+      "stem": "When the pilot rolls into a right bank, the ailerons move",
+      "options": [
+        "both trailing edges down, increasing lift on both wings.",
+        "right aileron up and left aileron down.",
+        "right aileron down and left aileron up."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "Up aileron on the right wing reduces its camber and lift; down aileron on the left raises its lift, rolling the airplane right. PHAK 6-3."
+    },
+    {
+      "n": 13,
+      "stem": "Extending the wing flaps at a constant angle of attack",
+      "options": [
+        "increases lift and increases induced drag.",
+        "increases lift and decreases induced drag.",
+        "increases lift with no change in drag until full deflection."
+      ],
+      "answer": "A",
+      "acs": "PA.IV.B.K1",
+      "chapter": "aircraft-structure",
+      "note": "Flaps are high-lift devices that raise both lift and induced drag at any given AOA, permitting high cruise speed and low landing speed. PHAK 6-8."
+    },
+    {
+      "n": 14,
+      "stem": "Rolling into a left turn, an airplane initially yaws to the right. The cause is",
+      "options": [
+        "gyroscopic precession of the propeller acting 90° ahead of the roll input.",
+        "slipstream striking the left side of the vertical stabilizer.",
+        "greater induced drag on the right wing, whose aileron is deflected down."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "Adverse yaw: the rising-lift (down-aileron) wing also makes more drag, yawing the nose opposite the bank. Most pronounced at low airspeed and large deflections. PHAK 6-3 to 6-4."
+    },
+    {
+      "n": 15,
+      "stem": "Frise-type ailerons reduce adverse yaw by",
+      "options": [
+        "deflecting the rudder automatically through interconnect springs.",
+        "projecting the leading edge of the raised aileron into the airflow to add drag on the descending wing.",
+        "raising the up aileron a smaller distance than the down aileron is lowered."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "The raised Frise aileron pivots on an offset hinge, putting its leading edge into the airstream. Differential ailerons raise the up aileron MORE, not less; springs are the coupled-rudder scheme. PHAK 6-4 to 6-5."
+    },
+    {
+      "n": 16,
+      "stem": "Why is elevator back pressure required to maintain altitude in a level turn?",
+      "options": [
+        "The rudder deflection in the turn reduces total thrust.",
+        "A turn requires more lift than straight-and-level flight.",
+        "Adverse yaw tilts the lift vector behind the center of gravity."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "In a bank, part of the lift turns the airplane, so total lift must increase to keep supporting weight; the steeper the bank, the more back pressure. PHAK 6-4."
+    },
+    {
+      "n": 17,
+      "stem": "Moving the control column aft pitches the nose up because the elevator",
+      "options": [
+        "trailing edge rises, increasing the downward aerodynamic force on the tail.",
+        "trailing edge drops, increasing lift on the tail.",
+        "streamlines with the stabilizer, letting the nose-heavy airplane rotate."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "Up elevator increases the tail-down force; the tail moves down, the nose pitches up about the CG. PHAK 6-5."
+    },
+    {
+      "n": 18,
+      "stem": "At a very high angle of attack with low airspeed and an aft CG, a T-tail airplane may be more susceptible than a conventional-tail airplane to",
+      "options": [
+        "aileron flutter caused by wingtip vortices.",
+        "a deep stall, with the wing's turbulent wake blanketing the elevator.",
+        "rudder lock caused by propeller slipstream."
+      ],
+      "answer": "B",
+      "acs": "PA.VII.A.K1",
+      "chapter": "aircraft-structure",
+      "note": "In a deep stall the horizontal tail sits in the wing's wake and elevator authority can be reduced or lost. PHAK 6-6."
+    },
+    {
+      "n": 19,
+      "stem": "The antiservo tab on a stabilator moves",
+      "options": [
+        "opposite the stabilator trailing edge, to assist the pilot's control input.",
+        "in the same direction as the stabilator trailing edge, to reduce its sensitivity.",
+        "only when the trim wheel is moved, like a conventional trim tab."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "Unlike most tabs, the antiservo tab moves the SAME direction as the surface, making the stabilator less sensitive; it also serves as a trim device. PHAK 6-7, 6-11."
+    },
+    {
+      "n": 20,
+      "stem": "How does a canard surface differ from a conventional aft horizontal tail?",
+      "options": [
+        "The canard produces lift and holds the nose up; an aft tail pushes down to keep the nose from dropping.",
+        "The canard produces a download like an aft tail, but ahead of the CG.",
+        "The canard is a fixed surface and provides no pitch control."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "The canard lifts, which is why it is theoretically more efficient: the horizontal surface helps carry the airplane instead of pushing down. PHAK 6-7."
+    },
+    {
+      "n": 21,
+      "stem": "Rudder effectiveness in a propeller-driven airplane increases with",
+      "options": [
+        "higher airspeed and propeller slipstream over the tail.",
+        "lower airspeed, because the surface has more time to act on the air.",
+        "aft CG positions that lengthen the tail arm."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "Rudder force grows with speed, and slipstream across the rudder adds effectiveness; large deflections are needed at low speed, small ones at high speed. PHAK 6-8."
+    },
+    {
+      "n": 22,
+      "stem": "Which flap type forms a duct that directs high-energy air from below the wing over the flap's upper surface, delaying airflow separation?",
+      "options": [
+        "Split flap",
+        "Plain flap",
+        "Slotted flap"
+      ],
+      "answer": "C",
+      "acs": "PA.IV.B.K1",
+      "chapter": "aircraft-structure",
+      "note": "Slotted flaps, the most popular type, produce much higher maximum lift coefficients than plain or split flaps. Fowler flaps add area as well by sliding aft. PHAK 6-8 to 6-9."
+    },
+    {
+      "n": 23,
+      "stem": "Spoilers used for roll control have what advantage over ailerons?",
+      "options": [
+        "They increase lift on the rising wing for a faster roll rate.",
+        "They reduce stall speed when deployed together.",
+        "They eliminate adverse yaw, since the rolling wing's drag increases rather than the opposite wing's lift."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "Spoilers reduce lift and add drag on the wing they rise from, so the yaw is into the turn. Deployed together they steepen descent without airspeed gain and dump lift after landing. PHAK 6-10."
+    },
+    {
+      "n": 24,
+      "stem": "To trim an airplane that requires constant back pressure on the control column, the elevator trim tab should move",
+      "options": [
+        "in the same direction as the elevator to balance the hinge moment.",
+        "up, which deflects the elevator trailing edge down.",
+        "down, which deflects the elevator trailing edge up."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-structure",
+      "note": "Constant back pressure means nose-up trim is needed: the tab goes down, forcing the elevator trailing edge up. Set power, attitude, and configuration first, then trim. PHAK 6-10 to 6-11."
+    }
+  ]
+}

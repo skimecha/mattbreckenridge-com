@@ -208,8 +208,25 @@ plus the two inline images for Q48/Q49, ~4 MB).
   PyMuPDF at 170 dpi, cropped to the page's content bbox (Appendix 2
   page "2-N" is PDF page 34+N). The source PDFs and render scripts
   lived in the session scratchpad; re-download from faa.gov to redo.
-- Next: P2 (extend the author-chapter skill with `questions[]`, pilot
-  2-3 chapters, chapter quizzes + first stage exam). Then P3+ per plan.
+- P2 SHIPPED 2026-12-06: authored quiz banks for the three Stage 1
+  chapters (banks/authored/aircraft-structure.json 24 q, aircraft-
+  systems.json 36 q, aircraft-instruments.json 30 q; 90 original
+  questions authored from the PHAK ch 3/6/7/8 drill files, misconception
+  fields used as distractors, answer letters balanced exactly a third
+  each) plus the Stage 1 Practice Exam (banks/authored/stage-1.json),
+  which is a COMPOSED bank: `compose: [{bank, pick:[ns]}]` selects 40
+  questions from the chapter banks and exam.js materializes it at load
+  with sequential n (deterministic, so resume stays valid). Question
+  text lives only in chapter banks. Chapter Test cards and stage exam
+  rows are live for chapters with a spine `quiz`/`bank` field; routes
+  carry slashes (#/exam/authored/stage-1; result id is the last
+  segment). The authoring rules live in the archive folder's
+  author-chapter skill under "questions[] output" (extended 2026-12-06,
+  working-copy edit; that repo's session owns the commit). Authored
+  banks are public and must only ever derive from public-domain sources
+  (PHAK/FAR-AIM/AFH), NEVER Gleim or Pilot Institute.
+- Next: P3+ per plan (absorb Drill/Encode, Cards, retire /ppl, demo
+  framing); more chapter banks as Matt studies toward them.
 
 ## Backlog (deferred ideas, not approved)
 

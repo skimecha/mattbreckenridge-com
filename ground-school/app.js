@@ -72,6 +72,8 @@
     var now = Date.now();
     var drillsDue = benchSkills().filter(function (s) { return !s.due || s.due <= now; }).length;
     var faaBest = window.gsExam.best("faa-par");
+    var stageLast = window.gsExam.history().filter(function (h) { return h.bank.indexOf("authored/stage-") === 0; })
+      .sort(function (a, b) { return b.ts - a.ts; })[0] || null;
     var user = window.mbAuth && window.mbAuth.user();
 
     var html = '<div class="eyebrow">FAA Private Pilot</div><h1>Ground School</h1>' +
@@ -81,7 +83,7 @@
       '<div class="stat-row">' +
       '<div class="stat"><b>' + started + '/' + contents.length + '</b><span>chapters started</span></div>' +
       '<div class="stat"><b>' + drillsDue + '</b><span>drills due</span></div>' +
-      '<div class="stat"><b>—</b><span>last stage exam</span></div>' +
+      '<div class="stat"><b>' + (stageLast ? stageLast.pct + '%' : '—') + '</b><span>last stage exam</span></div>' +
       '<div class="stat"><b>' + (faaBest ? faaBest.pct + '%' : '—') + '</b><span>FAA sample exam</span></div>' +
       '</div></div>';
     if (!user) html += '<p class="note" style="margin:-4px 0 10px">Chapter progress comes from the <a href="/ppl/">mastery tracker</a>, drills from the <a href="/bench/">bench</a>, cards from <a href="/flashcards/">flashcards</a>, all read from this browser. <a href="/account/?next=/ground-school/">Sign in</a> to sync exam results across devices.</p>';
@@ -94,13 +96,14 @@
         var num = String(c.order).padStart(2, "0");
         if (c.kind === "exam") {
           var live = !!c.bank, b = live ? window.gsExam.best(c.bank) : null, ip = live ? window.gsExam.inProgress(c.bank) : null;
-          var right = !live ? '<span class="chip">Authored bank · P2</span>' :
+          var isFaa = c.bank === "faa-par";
+          var right = !live ? '<span class="chip">Authored bank · later phase</span>' :
             (b ? '<span class="pct ' + (b.pct >= 70 ? "done" : "fail") + '">' + b.pct + '%</span>' : '') +
             ' <a class="btn ghost small" href="#/exam/' + c.bank + '">' + (ip ? "Resume" : b ? "Retake" : "Start") + '</a>';
           // A div, not an <a>: the row holds its own Start/Resume link and anchors cannot nest.
           html += '<div class="chap exam-row' + (live ? " live" : "") + '" data-href="#/ch/' + c.id + '" role="link" tabindex="0">' +
             '<div class="num">' + (c.stage === "final" ? "F" : "S" + c.stage) + '</div>' +
-            '<div><div class="title">' + esc(c.title) + (live ? ' · 61 questions, verbatim' : '') + '</div><div class="meta">' + (live ? "FAA bank · timed · figures" : "checkpoint") + '</div></div>' +
+            '<div><div class="title">' + esc(c.title) + (isFaa ? ' · 61 questions, verbatim' : '') + '</div><div class="meta">' + (live ? (c.bankNote || (isFaa ? "FAA bank · timed · figures" : "authored bank · timed")) : "checkpoint") + '</div></div>' +
             '<div style="text-align:right">' + right + '</div></div>';
           return;
         }
@@ -113,7 +116,7 @@
           chips = '<span class="chip ' + (bs.sections ? "on" : "") + '">Learn</span>' +
             '<span class="chip ' + (bs.items ? "on" : "") + '">Drill' + (bs.due ? " · " + bs.due : "") + '</span>' +
             '<span class="chip ' + ((c.decks || []).some(function (d) { return deckInfo(d).exists; }) ? "on" : "") + '">Cards</span>' +
-            '<span class="chip">Test</span>' +
+            '<span class="chip ' + (c.quiz ? "on" : "") + '">Test</span>' +
             (c.tools || []).map(function (t) { var tool = spine.tools[t]; return '<span class="chip tool">' + esc(tool.label) + (tool.url ? " &nearr;" : "") + '</span>'; }).join("");
         }
         html += '<a class="chap" href="#/ch/' + c.id + '">' +
@@ -181,8 +184,18 @@
       : (decks.length ? 'Deck' + (decks.length > 1 ? 's' : '') + ' ' + decks.map(function (d) { return '<code>' + esc(d.id) + '</code>'; }).join(", ") + ' not in this browser yet (imported via the bench, signed in).' : 'No deck mapped to this chapter yet.')) +
       '</p><div class="acts">' + (have.length ? have.map(function (d) { return '<a class="btn ghost" href="/flashcards/#/study/' + encodeURIComponent(d.id) + '">Review' + (have.length > 1 ? ' · ' + esc(d.name) : ' cards') + '</a>'; }).join("") : '<a class="btn ghost" href="/flashcards/">Open flashcards</a>') + '</div></div>';
     // Test
-    html += '<div class="mode"><h3>Test <span class="tag soon">Authored bank · next phase</span></h3><p>Chapter quiz from the authored question bank (original questions from PHAK and FAR/AIM). Not built yet; the stage exam row below lands with it. Until then, the FAA sample exam is the only bank.</p>' +
-      '<div class="acts"><span class="btn disabled">Start quiz</span><a class="btn ghost" href="#/ch/final-exam">FAA sample exam</a></div></div>';
+    if (c.quiz) {
+      var qhs = window.gsExam.historyFor(c.quiz), qbest = window.gsExam.best(c.quiz), qip = window.gsExam.inProgress(c.quiz);
+      html += '<div class="mode"><h3>Test <span class="tag auth">Authored bank</span></h3><p>' +
+        'Chapter quiz: original questions authored from PHAK' + (qbest
+          ? '. Best <b>' + qbest.pct + '%</b>' + (qhs.length > 1 ? ' · last ' + qhs[0].pct + '% (' + qhs.length + ' attempts)' : ' (1 attempt)') + '.'
+          : '. No attempts yet.') +
+        '</p><div class="acts"><a class="btn" href="#/exam/' + c.quiz + '">' + (qip ? "Resume quiz" : qbest ? "Retake quiz" : "Start quiz") + '</a>' +
+        (qhs.length ? '<a class="btn ghost" href="#/result/' + c.quiz + '/' + qhs[0].id + '">Review last</a>' : '') + '</div></div>';
+    } else {
+      html += '<div class="mode"><h3>Test <span class="tag soon">Authored bank · not yet</span></h3><p>Chapter quiz from the authored question bank (original questions from PHAK and FAR/AIM). This chapter\'s bank has not been authored yet.</p>' +
+        '<div class="acts"><span class="btn disabled">Start quiz</span><a class="btn ghost" href="#/ch/final-exam">FAA sample exam</a></div></div>';
+    }
     html += '</div>';
 
     (c.tools || []).forEach(function (t) {
@@ -195,11 +208,16 @@
 
   function renderExamCard(c) {
     if (!c.bank) {
-      return '<div class="panel"><h3 style="margin:0 0 4px">Stage checkpoint <span class="tag soon">Authored bank · next phase</span></h3><p class="note">Stage exams draw on the authored question bank, which is the next build phase. Chapter quizzes and stage exams go live together.</p><span class="btn disabled">Start</span></div>';
+      return '<div class="panel"><h3 style="margin:0 0 4px">Stage checkpoint <span class="tag soon">Authored bank · later phase</span></h3><p class="note">This stage\'s chapters have no authored question banks yet. Stage exams arrive with their chapters\' quizzes as bank authoring progresses.</p><span class="btn disabled">Start</span></div>';
     }
+    var isFaa = c.bank === "faa-par";
     var hs = window.gsExam.historyFor(c.bank), best = window.gsExam.best(c.bank), ip = window.gsExam.inProgress(c.bank);
-    var html = '<div class="panel callout"><h3 style="margin:0 0 4px">FAA Sample Exam <span class="tag faa">FAA bank · verbatim</span></h3>' +
-      '<p class="note">The FAA\'s published PAR sample set: 61 questions, 150 minutes, 70% to pass. Questions and figures are the FAA\'s own; the answer key is derived (the FAA publishes none), so treat a disputed item as a prompt to check the source.</p>' +
+    var head = isFaa
+      ? '<h3 style="margin:0 0 4px">FAA Sample Exam <span class="tag faa">FAA bank · verbatim</span></h3>' +
+        '<p class="note">The FAA\'s published PAR sample set: 61 questions, 150 minutes, 70% to pass. Questions and figures are the FAA\'s own; the answer key is derived (the FAA publishes none), so treat a disputed item as a prompt to check the source.</p>'
+      : '<h3 style="margin:0 0 4px">' + esc(c.title) + ' <span class="tag auth">Authored bank</span></h3>' +
+        '<p class="note">' + esc(c.bankBlurb || "Drawn from this stage's authored chapter banks: original questions from public-domain FAA handbooks. Edit or dispute a question in its chapter bank file.") + '</p>';
+    var html = '<div class="panel callout">' + head +
       '<div class="acts" style="display:flex;gap:8px;flex-wrap:wrap">' +
       (ip ? '<a class="btn" href="#/exam/' + c.bank + '">Resume · ' + Object.keys(ip.answers).length + ' answered</a><button class="btn danger" id="discard">Discard attempt</button>' : '<a class="btn" href="#/exam/' + c.bank + '">' + (hs.length ? "Retake" : "Start") + ' exam</a>') +
       '</div></div>';
@@ -223,7 +241,7 @@
   }
 
   /* ── exam + review ── */
-  function examChapter(bankId) { return spine.chapters.find(function (c) { return c.bank === bankId; }); }
+  function examChapter(bankId) { return spine.chapters.find(function (c) { return c.bank === bankId || c.quiz === bankId; }); }
   function renderExam(bankId) {
     var ch = examChapter(bankId);
     app.innerHTML = '<div class="note" style="font-family:var(--mono);letter-spacing:.15em;text-transform:uppercase;font-size:12px;text-align:center;padding:60px 0">Loading bank…</div>';
@@ -251,9 +269,11 @@
   function route() {
     if (runner) { runner.save(); runner.destroy(); runner = null; }
     var parts = (location.hash || "#/").slice(2).split("/");
+    // Bank ids may contain a slash (authored/stage-1): the bank is everything
+    // between the route name and, for results, the trailing result id.
     if (parts[0] === "ch" && parts[1]) renderChapter(decodeURIComponent(parts[1]));
-    else if (parts[0] === "exam" && parts[1]) return renderExam(parts[1]);
-    else if (parts[0] === "result" && parts[1] && parts[2]) return renderResult(parts[1], parts[2]);
+    else if (parts[0] === "exam" && parts[1]) return renderExam(parts.slice(1).join("/"));
+    else if (parts[0] === "result" && parts.length >= 3) return renderResult(parts.slice(1, -1).join("/"), parts[parts.length - 1]);
     else renderHub();
     window.scrollTo(0, 0);
   }
@@ -268,7 +288,7 @@
     });
   }
 
-  fetch("course-spine.json?v=1").then(function (r) { return r.json(); }).then(function (s) {
+  fetch("course-spine.json?v=2").then(function (r) { return r.json(); }).then(function (s) {
     spine = s;
     authNote();
     // First paint waits for the cloud reconcile (bounded by kv-sync's timeout) so

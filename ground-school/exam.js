@@ -29,7 +29,28 @@
     return fetch("banks/" + id + ".json?v=1").then(function (r) {
       if (!r.ok) throw new Error("bank " + id + " failed to load (" + r.status + ")");
       return r.json();
-    }).then(function (b) { banks[id] = b; return b; });
+    }).then(materialize).then(function (b) { banks[id] = b; return b; });
+  }
+  // A composed bank (stage exam) holds no question text of its own: compose[]
+  // names source banks and picks question numbers from each. Questions are
+  // materialized here with sequential n (deterministic, so resume stays valid),
+  // and the source banks' acs maps are merged in.
+  function materialize(bank) {
+    if (!bank.compose) return Promise.resolve(bank);
+    return Promise.all(bank.compose.map(function (part) { return loadBank(part.bank); })).then(function (srcs) {
+      var qs = [], acs = {}, n = 0;
+      bank.compose.forEach(function (part, i) {
+        var src = srcs[i];
+        Object.keys(src.acs || {}).forEach(function (k) { acs[k] = src.acs[k]; });
+        part.pick.forEach(function (pn) {
+          var q = src.questions.find(function (x) { return x.n === pn; });
+          if (q) { n++; qs.push(Object.assign({}, q, { n: n })); }
+        });
+      });
+      bank.questions = qs;
+      bank.acs = Object.assign(acs, bank.acs || {});
+      return bank;
+    });
   }
   function history() { return lsGet(HISTORY_KEY) || []; }
   function historyFor(bankId) { return history().filter(function (h) { return h.bank === bankId; }).sort(function (a, b) { return b.ts - a.ts; }); }

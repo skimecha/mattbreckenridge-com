@@ -1,0 +1,492 @@
+{
+  "id": "authored/aircraft-systems",
+  "kind": "authored",
+  "title": "Aircraft Systems Quiz",
+  "subtitle": "Original questions authored from PHAK chapter 7",
+  "source": {
+    "name": "Authored for mattbreckenridge.com from the Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25), chapter 7",
+    "note": "Original questions grounded in public-domain FAA handbooks. Editable; this bank is independent of the verbatim FAA sample bank."
+  },
+  "answerKey": {
+    "source": "authored"
+  },
+  "passPct": 70,
+  "timeLimitMin": 50,
+  "figures": {},
+  "acs": {
+    "PA.I.G": "Operation of systems",
+    "PA.I.B": "Airworthiness requirements",
+    "PA.IX.C": "Systems and equipment malfunctions",
+    "PA.I.F": "Performance and limitations"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "stem": "In a four-stroke reciprocating engine, the correct order of the strokes is",
+      "options": [
+        "intake, power, compression, exhaust.",
+        "compression, intake, power, exhaust.",
+        "intake, compression, power, exhaust."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Intake draws the mixture in, compression squeezes it, power is the ignition-driven downstroke, exhaust purges the burned gases. PHAK 7-3 to 7-4."
+    },
+    {
+      "n": 2,
+      "stem": "Horizontally opposed engines dominate small aircraft chiefly because they",
+      "options": [
+        "offer a high power-to-weight ratio and a small, streamlined frontal area.",
+        "can run on either AVGAS or jet fuel.",
+        "are the only configuration that permits an odd number of cylinders."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "The compact crankcase is light and the flat layout reduces frontal area and drag. Opposed engines always have an EVEN number of cylinders. PHAK 7-2."
+    },
+    {
+      "n": 3,
+      "stem": "A propeller blade is twisted from hub to tip so that",
+      "options": [
+        "the tip, which travels fastest, carries the greatest pitch angle.",
+        "the blade cannot exceed its critical angle of attack at any rpm.",
+        "each blade section meets its local airflow at an angle producing roughly uniform lift along the blade."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "The tip moves fastest, so pitch is GREATEST at the hub and least at the tip; matching angle to local speed evens out the lift. PHAK 7-4 to 7-5."
+    },
+    {
+      "n": 4,
+      "stem": "Compared with a cruise propeller, a fixed-pitch climb propeller has",
+      "options": [
+        "lower pitch, allowing higher rpm and more horsepower for takeoff and climb.",
+        "higher pitch, producing more horsepower at takeoff.",
+        "variable pitch within a narrow governed range."
+      ],
+      "answer": "A",
+      "acs": "PA.I.F.K1",
+      "chapter": "aircraft-systems",
+      "note": "Lower pitch means less drag on the blade, higher rpm, and more power for climb, at the cost of cruise efficiency. PHAK 7-5."
+    },
+    {
+      "n": 5,
+      "stem": "With a constant-speed propeller, engine power output is indicated on the",
+      "options": [
+        "tachometer.",
+        "manifold pressure gauge.",
+        "exhaust gas temperature gauge."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Throttle sets power, shown as manifold pressure; the propeller control selects rpm, which the governor then holds by changing blade angle. PHAK 7-6."
+    },
+    {
+      "n": 6,
+      "stem": "A constant-speed propeller behaves like a fixed-pitch propeller when",
+      "options": [
+        "the blade angle reaches one of its pitch stops.",
+        "manifold pressure exceeds the governed limit.",
+        "the propeller control is set to maximum rpm in cruise."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Outside the constant-speed range, against a stop, rpm again varies with airspeed and load. PHAK 7-6."
+    },
+    {
+      "n": 7,
+      "stem": "Before engine start at a sea-level airport on a standard day, the manifold pressure gauge reads approximately",
+      "options": [
+        "zero inches of mercury.",
+        "12 inches of mercury.",
+        "29.92 inches of mercury."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "With the engine stopped the gauge shows ambient pressure; at idle it drops well below (about 12 \"Hg), and a power loss in flight shows as a RISE toward ambient. PHAK 7-6."
+    },
+    {
+      "n": 8,
+      "stem": "When reducing power on an engine with a constant-speed propeller, the correct order is",
+      "options": [
+        "reduce rpm first, then manifold pressure, to keep the governor in its range.",
+        "reduce manifold pressure first, then rpm, to avoid exceeding the manifold pressure limit.",
+        "reduce both simultaneously to hold the power loading constant."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Reducing rpm first makes manifold pressure rise automatically and can overstress the cylinders. Increasing power is the reverse: rpm up first, then manifold pressure. PHAK 7-7."
+    },
+    {
+      "n": 9,
+      "stem": "The alternate air source in an induction system exists because",
+      "options": [
+        "the intake filter can become clogged, including by ice or debris.",
+        "carburetor heat requires an unfiltered air supply at all times.",
+        "ram air pressure falls too low at high angles of attack."
+      ],
+      "answer": "A",
+      "acs": "PA.IX.C.K1",
+      "chapter": "aircraft-systems",
+      "note": "Alternate air, usually drawn from inside the cowling, bypasses a clogged filter automatically or manually. PHAK 7-7."
+    },
+    {
+      "n": 10,
+      "stem": "In a float-type carburetor, fuel is forced through the main jet into the airstream by",
+      "options": [
+        "the engine-driven fuel pump's discharge pressure.",
+        "low pressure created in the venturi throat.",
+        "the float chamber's needle valve spring."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Air accelerating through the venturi creates low pressure that draws fuel from the jet; the float and needle valve just regulate the chamber's fuel level. PHAK 7-8."
+    },
+    {
+      "n": 11,
+      "stem": "Carburetor ice can form in outside air temperatures as high as",
+      "options": [
+        "38 °F, if frost or freezing fog is present.",
+        "70 °F, but only when flying through visible moisture.",
+        "100 °F, with relative humidity as low as 50 percent."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Vaporization and the venturi pressure drop can cool carburetor air by 60-70 °F. Icing is most likely below 70 °F with humidity above 80 percent, but neither freezing OAT nor visible moisture is required. PHAK 7-9 to 7-10."
+    },
+    {
+      "n": 12,
+      "stem": "On an airplane with a constant-speed propeller, the first indication of carburetor icing is usually",
+      "options": [
+        "a decrease in rpm.",
+        "a decrease in manifold pressure with no change in rpm.",
+        "a rise in exhaust gas temperature."
+      ],
+      "answer": "B",
+      "acs": "PA.IX.C.K1",
+      "chapter": "aircraft-systems",
+      "note": "The governor flattens blade pitch to hold rpm as power is lost, so rpm stays put while manifold pressure falls. With a fixed-pitch propeller the first sign is an rpm drop. PHAK 7-10."
+    },
+    {
+      "n": 13,
+      "stem": "Carburetor heat is applied in flight because ice is suspected. Power drops further and the engine runs rougher. The pilot should",
+      "options": [
+        "return the carburetor heat to cold before more power is lost.",
+        "leave the heat full on; melting ice going through the engine causes the temporary roughness.",
+        "cycle the heat on and off in short bursts to shed the ice gradually."
+      ],
+      "answer": "B",
+      "acs": "PA.IX.C.K1",
+      "chapter": "aircraft-systems",
+      "note": "Expect a further drop and roughness for 30 seconds to several minutes as ice melts. Partial heat or short bursts can make icing worse. PHAK 7-10 to 7-11."
+    },
+    {
+      "n": 14,
+      "stem": "Besides melting ice, applying full carburetor heat",
+      "options": [
+        "leans the mixture and increases power slightly.",
+        "enriches the mixture and reduces power by up to 15 percent.",
+        "has no effect on mixture or power."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Heated air is less dense, so the mixture enriches and power falls. That is why full power operations like takeoff are made with carb heat cold. PHAK 7-11."
+    },
+    {
+      "n": 15,
+      "stem": "As an airplane climbs with the mixture left at FULL RICH, the fuel-air mixture",
+      "options": [
+        "becomes progressively richer, because air density falls while fuel metering stays the same.",
+        "becomes progressively leaner, because fuel density falls with altitude.",
+        "stays constant, because the carburetor meters by mass flow."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Thinner air with unchanged fuel flow enriches the mixture, lowering power, fouling plugs, and running rough; leaning compensates. PHAK 7-9."
+    },
+    {
+      "n": 16,
+      "stem": "Descending from cruise at high altitude with the mixture still leaned, the danger of leaving it alone is",
+      "options": [
+        "carburetor ice from the richer mixture.",
+        "detonation from a mixture that becomes too lean as air density increases.",
+        "spark plug fouling from excess fuel."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Denser air leans an already-lean mixture further; enrich during descent and monitor engine temperatures. PHAK 7-9."
+    },
+    {
+      "n": 17,
+      "stem": "Which problem can affect a fuel-injected engine just as it affects a carbureted engine?",
+      "options": [
+        "Fuel vaporization icing in the induction system",
+        "Impact ice blocking the air intake",
+        "Throttle-valve icing from the venturi temperature drop"
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Fuel injection largely eliminates evaporative icing, but impact ice can block either system's intake. Injection's own weaknesses are hot starts and vapor lock. PHAK 7-12."
+    },
+    {
+      "n": 18,
+      "stem": "A turbocharger is more efficient than an engine-driven supercharger because it",
+      "options": [
+        "compresses the fuel instead of the intake air.",
+        "spins at lower speeds, reducing friction losses.",
+        "is driven by energy recovered from the exhaust stream rather than by engine power."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "A gear-driven supercharger consumes a large share of engine power; the turbocharger's turbine runs on exhaust gases that would otherwise be wasted. PHAK 7-12 to 7-13."
+    },
+    {
+      "n": 19,
+      "stem": "The critical altitude of a turbocharged engine is the altitude above which",
+      "options": [
+        "the waste gate is fully closed and manifold pressure, with rated horsepower, begins to fall.",
+        "the cabin requires supplemental oxygen for the crew.",
+        "the mixture can no longer be leaned without detonation."
+      ],
+      "answer": "A",
+      "acs": "PA.I.F.K1",
+      "chapter": "aircraft-systems",
+      "note": "Climbing, the waste gate closes gradually to hold boost; once fully closed the engine behaves like a normally aspirated one. PHAK 7-13 to 7-15."
+    },
+    {
+      "n": 20,
+      "stem": "With the battery and master switch OFF and the ignition switch OFF, moving the propeller by hand can still start the engine if",
+      "options": [
+        "residual current remains in the starter solenoid.",
+        "a magneto ground wire is broken or disconnected.",
+        "the alternator field circuit is closed."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Magnetos generate their own current whenever the crankshaft turns; the OFF position works by grounding them. Treat every propeller as hot. PHAK 7-15 to 7-16."
+    },
+    {
+      "n": 21,
+      "stem": "During the run-up magneto check, switching to one magneto produces no rpm drop at all. This indicates",
+      "options": [
+        "a perfectly timed, healthy ignition system.",
+        "a likely malfunction, such as the switch not actually grounding a magneto; the aircraft should not be flown.",
+        "fouled spark plugs on the magneto still in use."
+      ],
+      "answer": "B",
+      "acs": "PA.IX.C.K1",
+      "chapter": "aircraft-systems",
+      "note": "A small drop is normal and expected. No drop is as disqualifying as an excessive drop or engine stoppage. PHAK 7-15 to 7-16."
+    },
+    {
+      "n": 22,
+      "stem": "Which is NOT a function of engine oil in a reciprocating engine?",
+      "options": [
+        "Sealing between cylinder walls and pistons",
+        "Carrying heat and contaminants away from the engine",
+        "Raising combustion chamber temperatures for better vaporization"
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Oil lubricates, cools, seals, cleans. In a wet-sump system it lives in a sump integral to the engine; dry-sump systems carry it in an external tank. PHAK 7-16."
+    },
+    {
+      "n": 23,
+      "stem": "Shortly after starting a cold engine, oil pressure is normal but oil temperature shows no rise. The pilot should conclude",
+      "options": [
+        "nothing is wrong yet; oil temperature responds slowly and may take several minutes to register.",
+        "the oil system has failed and the engine must be shut down.",
+        "the oil viscosity is too low for the ambient temperature."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Oil pressure should show promptly after start; temperature lags. In flight, high oil temp suggests a plugged line, low quantity, or blocked cooler. PHAK 7-16 to 7-17."
+    },
+    {
+      "n": 24,
+      "stem": "Air cooling of a small aircraft engine is least effective during",
+      "options": [
+        "high-speed descents at low power.",
+        "ground operations, takeoffs, and go-arounds: high power at low airspeed.",
+        "cruise flight at high altitude."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Cooling airflow depends on airspeed. To cool an overheating engine: increase airspeed, enrich the mixture, reduce power, open cowl flaps. The CHT gauge responds directly; oil temperature lags. PHAK 7-17 to 7-18."
+    },
+    {
+      "n": 25,
+      "stem": "Cabin heat obtained from a shroud around the muffler is hazardous if the exhaust system cracks, because",
+      "options": [
+        "exhaust heat can ignite fuel vapor in the cabin heat ducting.",
+        "carbon monoxide, which is odorless and colorless, can enter the cabin air.",
+        "backpressure loss will overspeed the engine."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Cabin air is heated by passing around the muffler; a crack leaks CO into that air. PHAK 7-18."
+    },
+    {
+      "n": 26,
+      "stem": "Which combination of conditions is most likely to cause detonation?",
+      "options": [
+        "High power with an excessively lean mixture and a lower fuel grade than specified",
+        "Low power with an excessively rich mixture at low altitude",
+        "Rapid throttle reduction during a descent"
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Also high manifold pressure at low rpm and poor cylinder cooling. Detonation shows as high cylinder head temperature; avoid with proper fuel grade, enriched mixture, and shallow climbs. PHAK 7-19."
+    },
+    {
+      "n": 27,
+      "stem": "Preignition differs from detonation in that preignition is",
+      "options": [
+        "an explosive burn of the mixture after normal spark ignition.",
+        "a backfire through the induction system during start.",
+        "ignition of the mixture before the normal spark event, usually by a residual hot spot in the cylinder."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Both raise engine temperatures, hurt performance, can cause each other, and are hard to tell apart from the flight deck. PHAK 7-19 to 7-20."
+    },
+    {
+      "n": 28,
+      "stem": "Running a fuel tank completely dry in flight is discouraged because",
+      "options": [
+        "air drawn into the lines can cause vapor lock and make restart difficult.",
+        "the empty tank's vent will siphon fuel from the opposite tank.",
+        "the fuel gauges must be recalibrated after a tank is emptied."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "On fuel-injected engines the fuel in the lines can heat and vaporize, never reaching the cylinders. Prolonged single-tank feeding also unbalances the wings. PHAK 7-26."
+    },
+    {
+      "n": 29,
+      "stem": "Certification standards require a fuel quantity gauge to be accurate",
+      "options": [
+        "within 3 percent across its whole range.",
+        "only when it reads full.",
+        "only when it reads empty."
+      ],
+      "answer": "C",
+      "acs": "PA.I.B.K1",
+      "chapter": "aircraft-systems",
+      "note": "Any reading other than empty must be verified; visually check each tank during preflight and compare with the gauges. PHAK 7-26."
+    },
+    {
+      "n": 30,
+      "stem": "The specified fuel grade for an airplane is not available. The pilot should",
+      "options": [
+        "use the next lower grade, which ignites at a lower temperature.",
+        "use automobile gasoline of equivalent octane.",
+        "use the next higher grade, never a lower one."
+      ],
+      "answer": "C",
+      "acs": "PA.I.B.K1",
+      "chapter": "aircraft-systems",
+      "note": "A lower grade can detonate and push temperatures out of limits; autogas requires an STC. The grade number states knock resistance. 100LL is dyed blue. PHAK 7-27."
+    },
+    {
+      "n": 31,
+      "stem": "Water found when sumping one fuel tank during preflight means the pilot should",
+      "options": [
+        "keep draining until no trace of water appears in any sump, since more water in the system is probable.",
+        "rock the wings to mix the water into the fuel, where the engine can burn it.",
+        "note it in the squawk log and fly, since the strainer will catch the rest."
+      ],
+      "answer": "A",
+      "acs": "PA.I.B.K2",
+      "chapter": "aircraft-systems",
+      "note": "Water sinks below AVGAS and shows as a separated clear layer or cloudiness. Fill the tanks after the last flight of the day to limit condensation. PHAK 7-27 to 7-28."
+    },
+    {
+      "n": 32,
+      "stem": "Alternators are preferred over DC generators in light aircraft because alternators",
+      "options": [
+        "produce usable current even at low engine rpm.",
+        "need no voltage regulator.",
+        "power the ignition system directly if the battery fails."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "Generators under-produce at low rpm, drawing the battery down during taxi. Ignition runs on magnetos, independent of the electrical system entirely. PHAK 7-30."
+    },
+    {
+      "n": 33,
+      "stem": "In flight, a center-zero ammeter shows a full-scale deflection on the minus side. This indicates",
+      "options": [
+        "the voltage regulator is overcharging the battery.",
+        "normal charging after an engine start.",
+        "the alternator or generator has malfunctioned and the load is running on the battery."
+      ],
+      "answer": "C",
+      "acs": "PA.IX.C.K1",
+      "chapter": "aircraft-systems",
+      "note": "Full-scale minus = alternator failure; full-scale plus = regulator malfunction. A small plus reading is the normal battery charging rate. PHAK 7-31."
+    },
+    {
+      "n": 34,
+      "stem": "Tricycle landing gear resists ground looping primarily because",
+      "options": [
+        "the nosewheel steers more precisely than a tailwheel.",
+        "the main wheels carry less load than on a tailwheel airplane.",
+        "the center of gravity is forward of the main wheels, which keeps the airplane tracking straight."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "With the CG ahead of the mains, a swerve tends to straighten itself; a tailwheel airplane's aft CG can swing around the gear. Tricycle gear also permits harder braking and better forward visibility. PHAK 7-33 to 7-34."
+    },
+    {
+      "n": 35,
+      "stem": "A pressurized cabin at maximum cruising altitude is typically maintained at a cabin pressure altitude of about",
+      "options": [
+        "8,000 feet.",
+        "12,500 feet.",
+        "sea level."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-systems",
+      "note": "An outflow valve regulates escaping air to hold roughly an 8,000-foot cabin, where supplemental oxygen is not required. PHAK 7-34 to 7-35."
+    },
+    {
+      "n": 36,
+      "stem": "Under 14 CFR 91.211, flight crew must use supplemental oxygen when the cabin pressure altitude is above 12,500 feet MSL up to and including 14,000 feet MSL",
+      "options": [
+        "at all times at those altitudes.",
+        "for any portion of flight at night.",
+        "for the portion of flight at those altitudes lasting more than 30 minutes."
+      ],
+      "answer": "C",
+      "acs": "PA.I.F.K2",
+      "chapter": "aircraft-systems",
+      "note": "Above 14,000 feet the crew needs oxygen immediately; above 15,000 feet every occupant must be PROVIDED oxygen. PHAK 7-37."
+    }
+  ]
+}

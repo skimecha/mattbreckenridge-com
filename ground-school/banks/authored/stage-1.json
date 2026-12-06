@@ -1,0 +1,21 @@
+{
+  "id": "authored/stage-1",
+  "kind": "authored",
+  "title": "Stage 1 Practice Exam",
+  "subtitle": "The machine: structure, systems, instruments",
+  "source": {
+    "name": "Composed from the authored chapter banks for Aircraft Structure, Aircraft Systems, and Aircraft Instruments",
+    "note": "Question text lives in the chapter banks; this file only selects and orders. Edit questions there."
+  },
+  "answerKey": { "source": "authored" },
+  "passPct": 70,
+  "timeLimitMin": 75,
+  "figures": {},
+  "acs": {},
+  "compose": [
+    { "bank": "authored/aircraft-structure", "pick": [1, 3, 6, 8, 12, 14, 16, 17, 19, 22] },
+    { "bank": "authored/aircraft-systems", "pick": [1, 3, 5, 7, 8, 11, 12, 13, 15, 18, 20, 21, 24, 26, 29, 30, 33] },
+    { "bank": "authored/aircraft-instruments", "pick": [1, 3, 6, 7, 9, 10, 16, 17, 18, 19, 22, 25, 29] }
+  ],
+  "questions": []
+}

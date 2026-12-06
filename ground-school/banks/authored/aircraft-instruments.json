@@ -1,0 +1,414 @@
+{
+  "id": "authored/aircraft-instruments",
+  "kind": "authored",
+  "title": "Aircraft Instruments Quiz",
+  "subtitle": "Original questions authored from PHAK chapter 8",
+  "source": {
+    "name": "Authored for mattbreckenridge.com from the Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25), chapter 8",
+    "note": "Original questions grounded in public-domain FAA handbooks. Editable; this bank is independent of the verbatim FAA sample bank."
+  },
+  "answerKey": {
+    "source": "authored"
+  },
+  "passPct": 70,
+  "timeLimitMin": 50,
+  "figures": {},
+  "acs": {
+    "PA.I.G": "Operation of systems",
+    "PA.IX.C": "Systems and equipment malfunctions",
+    "PA.VI.A": "Pilotage and dead reckoning",
+    "PA.I.F": "Performance and limitations"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which flight instrument is connected to the pitot tube?",
+      "options": [
+        "The airspeed indicator, altimeter, and vertical speed indicator",
+        "The airspeed indicator and the altimeter",
+        "The airspeed indicator only"
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "The pitot tube feeds total (ram plus static) pressure to the ASI alone; the altimeter and VSI run on static pressure only. PHAK 8-1 to 8-2."
+    },
+    {
+      "n": 2,
+      "stem": "The airspeed indicator reads dynamic pressure because",
+      "options": [
+        "a calibrated leak bleeds the static component away over several seconds.",
+        "the pitot tube captures only the dynamic component of the airstream.",
+        "static pressure inside the case cancels the static component of the pitot pressure in the diaphragm."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "Total pressure enters the diaphragm, static fills the case, the static parts cancel, and the needle moves on what is left. The calibrated leak belongs to the VSI. PHAK 8-2, 8-8."
+    },
+    {
+      "n": 3,
+      "stem": "After switching to the alternate static source inside the flight deck, the altimeter and airspeed indicator will typically",
+      "options": [
+        "both read lower than actual.",
+        "both read higher than actual.",
+        "read unchanged, since static pressure is the same everywhere in the aircraft."
+      ],
+      "answer": "B",
+      "acs": "PA.IX.C.K1",
+      "chapter": "aircraft-instruments",
+      "note": "Cabin pressure is slightly lower than outside static, so the altimeter and ASI read high and the VSI shows a momentary climb; the AFM/POH quantifies the error. PHAK 8-2 to 8-3."
+    },
+    {
+      "n": 4,
+      "stem": "The sealed aneroid wafers inside an altimeter are evacuated to an internal pressure of",
+      "options": [
+        "zero (a full vacuum).",
+        "29.92 inches of mercury.",
+        "the field elevation pressure at the time of manufacture."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "Static pressure compresses or releases the wafer stack, and the linkage converts that into the pointer indications. PHAK 8-3."
+    },
+    {
+      "n": 5,
+      "stem": "The barometric scale in the altimeter's Kollsman window corrects for",
+      "options": [
+        "both nonstandard pressure and nonstandard temperature.",
+        "nonstandard temperature only, not nonstandard pressure.",
+        "nonstandard pressure only, not nonstandard temperature."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "Nothing on the altimeter corrects for temperature; that is why cold-weather errors exist. PHAK 8-4."
+    },
+    {
+      "n": 6,
+      "stem": "Flying from an area of high pressure into an area of low pressure without resetting the altimeter, the aircraft will be",
+      "options": [
+        "higher than the altimeter indicates.",
+        "lower than the altimeter indicates.",
+        "at the indicated altitude, since the altimeter self-corrects in flight."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "The airplane descends to the pressure level the altimeter was set for: high to low, look out below. Low to high leaves you higher than indicated. PHAK 8-4."
+    },
+    {
+      "n": 7,
+      "stem": "In air much colder than standard, true altitude is",
+      "options": [
+        "equal to indicated altitude as long as the current altimeter setting is used.",
+        "higher than indicated altitude, because cold air is denser.",
+        "lower than indicated altitude, an error that grows with height above the reporting station."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "Cold air packs pressure levels closer together; the error can exceed 1,000 feet. Fly a higher indicated altitude over terrain in cold weather. The altimeter setting does not fix this. PHAK 8-4 to 8-5."
+    },
+    {
+      "n": 8,
+      "stem": "An altimeter setting broadcast by ATIS is",
+      "options": [
+        "station pressure reduced to sea level, accurate only near the reporting station.",
+        "the pressure at the standard datum plane, valid across the entire sector.",
+        "density altitude at the field, corrected hourly."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "Reset station to station en route. Because all aircraft in an area share the setting, they share its errors, which supports vertical separation. PHAK 8-5."
+    },
+    {
+      "n": 9,
+      "stem": "The altimeter window still holds 29.94 while the current local setting is 29.69. Indicated altitude is 2,600 feet. Approximate actual altitude is",
+      "options": [
+        "2,850 feet.",
+        "2,600 feet.",
+        "2,350 feet."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "0.25 \"Hg of stale setting ≈ 250 feet, and with actual pressure lower than the window, the aircraft is lower than indicated. One inch of mercury ≈ 1,000 feet. PHAK 8-5 to 8-6."
+    },
+    {
+      "n": 10,
+      "stem": "Pressure altitude is the altitude indicated when",
+      "options": [
+        "the altimeter is set to the current altimeter setting.",
+        "29.92 is set in the Kollsman window.",
+        "the altimeter is corrected for nonstandard temperature."
+      ],
+      "answer": "B",
+      "acs": "PA.I.F.K1",
+      "chapter": "aircraft-instruments",
+      "note": "Height above the standard datum plane; the basis for computing density altitude, true altitude, and true airspeed. Density altitude is pressure altitude corrected for nonstandard temperature. PHAK 8-6 to 8-7."
+    },
+    {
+      "n": 11,
+      "stem": "During preflight the altimeter, set to the current reported setting, must agree with the surveyed field elevation within",
+      "options": [
+        "25 feet.",
+        "75 feet.",
+        "200 feet."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "More than 75 feet of error sends the instrument to a certificated repair station. PHAK 8-7."
+    },
+    {
+      "n": 12,
+      "stem": "The vertical speed indicator produces its rate indication by comparing",
+      "options": [
+        "pitot pressure against static pressure.",
+        "static pressure in its diaphragm against static pressure delayed through a calibrated leak into the case.",
+        "static pressure against the sealed pressure in its aneroid wafers."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "Level, the two equalize and the needle zeros; climbing or descending, the case lags the diaphragm and the differential moves the needle. PHAK 8-7."
+    },
+    {
+      "n": 13,
+      "stem": "After a pitch change, a stabilized rate on the VSI appears in approximately",
+      "options": [
+        "1 to 2 seconds.",
+        "6 to 9 seconds.",
+        "15 to 20 seconds."
+      ],
+      "answer": "B",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "The immediate needle direction is trend; the stabilized value is rate. Turbulence and rough technique lengthen the lag. PHAK 8-8."
+    },
+    {
+      "n": 14,
+      "stem": "The stall speeds and takeoff and landing speeds published in a POH are given as",
+      "options": [
+        "indicated airspeeds, which do not vary with altitude or temperature.",
+        "true airspeeds, which must be converted for each flight.",
+        "groundspeeds, assuming calm wind."
+      ],
+      "answer": "A",
+      "acs": "PA.I.F.K1",
+      "chapter": "aircraft-instruments",
+      "note": "Manufacturers base performance on IAS. CAS is IAS corrected for installation error; TAS is CAS corrected for altitude and temperature. PHAK 8-8 to 8-9."
+    },
+    {
+      "n": 15,
+      "stem": "A rule of thumb for true airspeed is to add, for each 1,000 feet of altitude, about",
+      "options": [
+        "2 percent to calibrated airspeed.",
+        "5 percent to calibrated airspeed.",
+        "2 knots to indicated airspeed."
+      ],
+      "answer": "A",
+      "acs": "PA.I.F.K1",
+      "chapter": "aircraft-instruments",
+      "note": "Thinner air needs more true speed for the same dynamic pressure. Flight plans use TAS; a flight computer is more accurate than the rule. PHAK 8-9."
+    },
+    {
+      "n": 16,
+      "stem": "Which important airspeed limitation does NOT appear as a marking on the airspeed indicator?",
+      "options": [
+        "Never-exceed speed (VNE)",
+        "Design maneuvering speed (VA)",
+        "Flap operating range (VFE)"
+      ],
+      "answer": "B",
+      "acs": "PA.I.F.K1",
+      "chapter": "aircraft-instruments",
+      "note": "VA lives on placards and in the AFM/POH, and it decreases as weight decreases. VLO and VLE are likewise unmarked. PHAK 8-9 to 8-10."
+    },
+    {
+      "n": 17,
+      "stem": "The pitot tube's ram opening becomes blocked but its drain hole stays clear. The airspeed indicator will",
+      "options": [
+        "freeze at the airspeed where the blockage occurred.",
+        "drop to zero as the trapped pressure vents to ambient.",
+        "behave like an altimeter, rising in a climb."
+      ],
+      "answer": "B",
+      "acs": "PA.IX.C.K1",
+      "chapter": "aircraft-instruments",
+      "note": "With the drain open, pitot-line pressure bleeds down to ambient and the ASI sees no differential. PHAK 8-10."
+    },
+    {
+      "n": 18,
+      "stem": "With the pitot tube AND its drain hole both blocked but the static system clear, the airspeed indicator will",
+      "options": [
+        "read zero at all airspeeds and altitudes.",
+        "show increasing airspeed in a climb and decreasing airspeed in a descent, like an altimeter.",
+        "fluctuate rapidly as the trapped pressure escapes."
+      ],
+      "answer": "B",
+      "acs": "PA.IX.C.K1",
+      "chapter": "aircraft-instruments",
+      "note": "The trapped diaphragm pressure is constant, so only case (static) pressure changes with altitude. Real airspeed changes produce no indication at all. This is what pitot heat protects against. PHAK 8-10 to 8-11."
+    },
+    {
+      "n": 19,
+      "stem": "If the static ports become completely blocked in flight, the altimeter and VSI will",
+      "options": [
+        "freeze at the blockage altitude and read a constant zero rate, respectively.",
+        "continue working with reduced accuracy.",
+        "both drop to zero."
+      ],
+      "answer": "A",
+      "acs": "PA.IX.C.K1",
+      "chapter": "aircraft-instruments",
+      "note": "The ASI keeps moving but reads wrong: low above the blockage altitude, high below, and inverted in climbs and descents. The alternate static source restores operation. PHAK 8-11."
+    },
+    {
+      "n": 20,
+      "stem": "Rigidity in space, the tendency of a spinning rotor to hold its plane of rotation, is the operating principle of the",
+      "options": [
+        "attitude indicator and heading indicator.",
+        "turn coordinator and inclinometer.",
+        "vertical speed indicator."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "The turn indicators instead use precession, the property that a deflective force takes effect 90° later in the direction of rotation. PHAK 8-15 to 8-16."
+    },
+    {
+      "n": 21,
+      "stem": "Most light aircraft split gyro power between a vacuum system and the electrical system so that",
+      "options": [
+        "a failure of one source still leaves a source of bank information.",
+        "the gyros can be run at two different speeds.",
+        "the vacuum pump is not loaded during engine start."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "Typically vacuum drives the attitude and heading indicators and electricity drives the turn coordinator. Normal suction is about 4.5 to 5.5 \"Hg; low suction makes gyros unstable and inaccurate. PHAK 8-16."
+    },
+    {
+      "n": 22,
+      "stem": "The miniature aircraft of a turn coordinator directly displays",
+      "options": [
+        "rate of roll and rate of turn, but no angle of bank.",
+        "angle of bank up to 30 degrees.",
+        "slip or skid of the aircraft."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "Its canted gimbal senses roll first, then turn rate; aligning the wing with the index gives a standard-rate 3°/second turn. The inclinometer ball, not the gyro, shows coordination. PHAK 8-16 to 8-17."
+    },
+    {
+      "n": 23,
+      "stem": "In a turn, the inclinometer ball has moved to the outside of the turn. The aircraft is",
+      "options": [
+        "slipping; correct with rudder opposite the ball.",
+        "coordinated, since the ball always swings outward in turns.",
+        "skidding; the rate of turn is too great for the angle of bank."
+      ],
+      "answer": "C",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "Ball outside = skid; ball inside = slip. Step on the ball, or adjust bank and turn rate. PHAK 8-18."
+    },
+    {
+      "n": 24,
+      "stem": "The attitude indicator's horizon bar stays level while the aircraft pitches and banks because the bar is",
+      "options": [
+        "fixed to a gyro that is rigid in space.",
+        "driven by the air data computer's acceleration sensors.",
+        "balanced on a pendulum damped in fluid."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "The gyro spins in the horizontal plane; the aircraft rotates around it. Older instruments can tumble beyond roughly 100-110° of bank or 60-70° of pitch. Use the bank scale only for amount of bank, since some pointers move opposite the bank direction. PHAK 8-18 to 8-19."
+    },
+    {
+      "n": 25,
+      "stem": "A heading indicator with no automatic slaving should be checked against the magnetic compass",
+      "options": [
+        "about every 15 minutes, while in straight-and-level flight at constant airspeed.",
+        "only during turns, when the compass is most stable.",
+        "once before takeoff; it holds its heading for the duration of the flight."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "Friction-induced precession plus the Earth's 15°-per-hour rotation make the card drift. Resetting in anything but steady straight-and-level invites compass errors. PHAK 8-19 to 8-22."
+    },
+    {
+      "n": 26,
+      "stem": "An angle of attack indicator is valuable because, for a given configuration, the critical angle of attack",
+      "options": [
+        "does not change with weight, bank angle, or density altitude, while stall speed does.",
+        "decreases predictably with altitude, unlike stall speed.",
+        "is displayed directly on the airspeed indicator's red line."
+      ],
+      "answer": "A",
+      "acs": "PA.I.G.K1",
+      "chapter": "aircraft-instruments",
+      "note": "An airplane can stall at any airspeed; it always stalls at the same critical AOA. The indicator shows the margin to that angle. PHAK 8-22 to 8-23."
+    },
+    {
+      "n": 27,
+      "stem": "A true course of 180° in an area of 14° easterly variation gives a magnetic course of",
+      "options": [
+        "194°.",
+        "180°, since variation applies only to headings, not courses.",
+        "166°."
+      ],
+      "answer": "C",
+      "acs": "PA.VI.A.K2",
+      "chapter": "aircraft-instruments",
+      "note": "East is least: subtract easterly variation. West variation is added. The agonic line, near Chicago, has zero variation. PHAK 8-24."
+    },
+    {
+      "n": 28,
+      "stem": "Compass deviation is caused by",
+      "options": [
+        "the angular difference between true north and magnetic north.",
+        "magnetic dip near the Earth's poles.",
+        "magnetic fields produced by the aircraft's own metal and electrical equipment."
+      ],
+      "answer": "C",
+      "acs": "PA.VI.A.K2",
+      "chapter": "aircraft-instruments",
+      "note": "Deviation varies with heading, not location. An AMT swings the compass and records residual error on the card; TC ± variation = MC, MC ± deviation = CC. PHAK 8-24 to 8-25."
+    },
+    {
+      "n": 29,
+      "stem": "Rolling out of a turn to a northerly heading in the northern hemisphere, the pilot should stop the turn",
+      "options": [
+        "exactly on the compass indication; turning errors affect only southerly headings.",
+        "after the compass passes the desired heading, because the card lags toward north.",
+        "before the compass reaches the desired heading, because the card leads toward north."
+      ],
+      "answer": "C",
+      "acs": "PA.VI.A.K2",
+      "chapter": "aircraft-instruments",
+      "note": "UNOS with the PHAK's framing: the card leads (undershoot) toward north and lags (overshoot) toward south. Rule of thumb: 15° plus half the latitude. PHAK 8-26."
+    },
+    {
+      "n": 30,
+      "stem": "Accelerating on a westerly heading in the northern hemisphere, the magnetic compass momentarily indicates",
+      "options": [
+        "a turn toward south.",
+        "no change; acceleration error appears only on north and south headings.",
+        "a turn toward north."
+      ],
+      "answer": "C",
+      "acs": "PA.VI.A.K2",
+      "chapter": "aircraft-instruments",
+      "note": "ANDS: Accelerate North, Decelerate South, on east and west headings, caused by dip acting on the tilted pendulous card. PHAK 8-26 to 8-27."
+    }
+  ]
+}

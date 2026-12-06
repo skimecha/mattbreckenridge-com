@@ -82,8 +82,11 @@ stack as the bench. One screen hierarchy:
 - **P1 Exam runner + FAA bank**: the genuinely new build. FAA sample exam
   end-to-end, including figures. This is the highest-value new capability
   and proves the runner before bank-authoring scales.
-- **P2 Authored banks**: extend author-chapter skill; author 2-3 chapters
-  as the pilot batch; per-chapter quizzes + first stage exam live.
+- **P2 Authored banks** (SHIPPED 2026-12-06): author-chapter skill
+  extended with a questions[] section; pilot batch = the three Stage 1
+  chapters (90 questions) + Stage 1 Practice Exam as a composed bank
+  (40 picks, question text stays in the chapter banks). Chapter quizzes
+  and stage exams go live per chapter as banks are authored.
 - **P3 Absorb Drill + Encode** into the hub as views (prereq: Encode
   sign-off). Bench remains available at /bench/ as the public demo.
 - **P4 Absorb Cards.**
