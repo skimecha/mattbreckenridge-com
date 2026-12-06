@@ -34,7 +34,7 @@ in `.claude/launch.json`, python http.server on :8765).
   `fc1:localdecks`) fed by the bench's Import library. Progress + local
   decks sync via `shared/kv-sync.js` when signed in (`app: "flashcards"`).
 - `/ppl/` — unlisted PPL training tracker (Pilot Institute course order).
-  Progress in localStorage, NOT yet synced.
+  Progress syncs via `shared/kv-sync.js` when signed in (`app: "ppl"`).
 - `/wx/` — unlisted Weather Report Drills (METAR/TAF/PIREP). Vanilla JS,
   no auth, no sync; quiz history only in localStorage `wx1:history`.
   See "Weather Report Drills" below.
@@ -55,8 +55,8 @@ Supabase project `rwdiveoezdvcjvwikgnw` (org Skimecha, free tier).
   only, created via dashboard. Multi-user-ready via RLS; opening signups
   later is a dashboard toggle.
 - Table `kv_store (user_id, app, key, value, updated_at)`, RLS
-  `auth.uid() = user_id`. App names: `calbench` (live), `flashcards` and
-  `ppl` reserved for the pending ports.
+  `auth.uid() = user_id`. App names, all live: `calbench`, `flashcards`,
+  `ppl`, `groundschool`.
 - The publishable key in shared/auth.js is safe to commit. NEVER handle the
   secret key; the one Matt once pasted into chat was revoked.
 - `bench/storage-adapter.js` v2: localStorage is always the read source;
@@ -65,7 +65,8 @@ Supabase project `rwdiveoezdvcjvwikgnw` (org Skimecha, free tier).
   local data loses to any existing remote copy.
 - Google OAuth: Google Cloud project `mattbreckenridge-com`, External,
   testing mode, callback = `https://rwdiveoezdvcjvwikgnw.supabase.co/auth/v1/callback`.
-- Phase 2 (NOT done): port flashcards + ppl onto the shared adapter.
+- Phase 2 DONE (noted 2026-12-06; the account-page copy lagged it and
+  was fixed the same day): flashcards + ppl ride shared/kv-sync.js.
 - Keep-alive + PLANNED FIREBASE MIGRATION (status as of 2026-10-21):
   Supabase free tier pauses projects after ~7 days without API activity.
   HISTORY: warnings led to a Mon+Thu cron ping (Oct 15, verified 200),
